@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Intraday Stock Trading</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Intraday Stock Trading</h1>
+  
+  <div id="dropZone" class="drop-zone">
+    <p>Drag and drop a CSV file here to load trades</p>
+    <input type="file" id="fileInput" accept=".csv" style="display: none;">
+    <button id="selectFileButton">Select CSV File</button>
+  </div>
+  
+  <div class="input-container">
+    <input type="text" id="stockInput" placeholder="Enter stock symbol" maxlength="10" pattern="[A-Z]*">
+    <input type="number" id="quantityInput" placeholder="Enter quantity" min="1">
+    <input type="number" id="priceInput" placeholder="Enter price" step="0.01" min="0.01">
+    <button id="buyButton">Buy</button>
+    <button id="sellButton">Sell</button>
+  </div>
+  
+  <table id="tradesTable">
+    <thead>
+      <tr>
+        <th>Stock Symbol</th>
+        <th>Volume</th>
+        <th>Price</th>
+        <th>Total Price</th>
+        <th>Order Type</th>
+      </tr>
+    </thead>
+    <tbody id="tradesTableBody">
+    </tbody>
+  </table>
+
+  <button id="exportButton">Export Trades to CSV</button>
+
+  <script src="index.js"></script>
+</body>
+</html>

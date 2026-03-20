@@ -1,0 +1,122 @@
+body {
+      font-family: Arial, sans-serif;
+      max-width: 800px;
+      margin: 20px auto;
+      padding: 20px;
+      background-color: #f5f5f5;
+    }
+    h1 {
+      color: #333;
+      text-align: center;
+    }
+    .input-container {
+      background-color: white;
+      padding: 20px;
+      border-radius: 8px;
+      margin-bottom: 20px;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+    input {
+      padding: 10px 12px;
+      border: 1px solid #ddd;
+      border-radius: 4px;
+      font-size: 14px;
+      flex: 1;
+      min-width: 150px;
+    }
+    button {
+      padding: 10px 20px;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      font-weight: bold;
+      font-size: 14px;
+      transition: background-color 0.3s;
+      white-space: nowrap;
+    }
+    #buyButton {
+      background-color: #4CAF50;
+      color: white;
+    }
+    #buyButton:hover {
+      background-color: #45a049;
+    }
+    #sellButton {
+      background-color: #f44336;
+      color: white;
+    }
+    #sellButton:hover {
+      background-color: #da190b;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background-color: white;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+    th, td {
+      border: 1px solid #ddd;
+      padding: 12px;
+      text-align: left;
+    }
+    th {
+      background-color: #333;
+      color: white;
+      font-weight: bold;
+    }
+    tr:nth-child(even) {
+      background-color: #f9f9f9;
+    }
+    tr:hover {
+      background-color: #f0f0f0;
+    }
+    .buy {
+      color: #4CAF50;
+      font-weight: bold;
+    }
+    .sell {
+      color: #f44336;
+      font-weight: bold;
+    }
+    #exportButton {
+      background-color: #2196F3;
+      color: white;
+      margin: 20px auto;
+      display: block;
+    }
+    #exportButton:hover {
+      background-color: #0b7dda;
+    }
+    .drop-zone {
+      border: 2px dashed #ccc;
+      border-radius: 10px;
+      padding: 20px;
+      text-align: center;
+      margin-bottom: 20px;
+      background-color: #fafafa;
+      transition: border-color 0.3s;
+    }
+    .drop-zone.dragover {
+      border-color: #007bff;
+      background-color: #e9f4ff;
+    }
+    .drop-zone p {
+      margin: 0 0 10px 0;
+      color: #666;
+    }
+    #selectFileButton {
+      background-color: #007bff;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+    #selectFileButton:hover {
+      background-color: #0056b3;
+    }
